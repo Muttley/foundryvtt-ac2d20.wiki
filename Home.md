@@ -1,4 +1,3 @@
-Welcome to the foundryvtt-ac2d20 wiki!
 # Setting up Your Development Environment
 The following software/versions are required for building and testing the system at the current time.
 
@@ -18,12 +17,12 @@ Check out the repository with either HTTPS or SSH:
 
 #### HTTPS Checkout
 ```
-git clone https://github.com/Muttley/foundryvtt-fallout.git
+git clone https://github.com/Muttley/foundryvtt-ac2d20.git
 ```
 
 #### SSH Checkout
 ```
-git clone git@github.com:Muttley/foundryvtt-fallout.git
+git clone git@github.com:Muttley/foundryvtt-ac2d20.git
 ```
 
 ### Build the System
@@ -45,7 +44,7 @@ You should see something like the following output:
 > build:watch
 > gulp
 
-[13:59:17] Using gulpfile ~/projects/foundryvtt-fallout/gulpfile.mjs
+[13:59:17] Using gulpfile ~/projects/foundryvtt-ac2d20/gulpfile.mjs
 [13:59:17] Starting 'default'...
 [13:59:17] Starting 'compileSass'...
 [13:59:17] Starting 'lintJavascript'...
@@ -61,17 +60,17 @@ Change directory to the `systems` directory your Foundry VTT Data folder and cre
 ##### Linux or OS X
 ```
 cd <foundry_data_folder>/systems
-ln -s <repository_directory>/system fallout
+ln -s <repository_directory>/system ac2d20
 ```
 
 ##### Windows
 ```
 cd %localappdata%\FoundryVTT\Data\systems
-mklink /d fallout <reposity_directory>\system
+mklink /d ac2d20 <reposity_directory>\system
 ```
 
 ### Run Foundry VTT
-Once the above steps are completed you should be able to run Foundry VTT and create a new World for the fallout as you would for any other system.
+Once the above steps are completed you should be able to run Foundry VTT and create a new World for the ac2d20 as you would for any other system.
 
 ## Development Workflow
 Within the repository you can run the following to compile the system and then watch files for changes:
